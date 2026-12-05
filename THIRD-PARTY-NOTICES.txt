@@ -20,3 +20,5 @@ Desktop theme icons are provided by the system theme and retain its licence.
 For exact installed versions and licence texts, see the corresponding
 /usr/share/doc/<package>/copyright files in the distribution.
 PayPal is an external payment service, not a bundled library or an endorsement.
+
+Voice recordings: two user-supplied MP3 files, decoded to PCM WAV for playback. Redistribution rights have not been independently verified; confirm permission before public distribution. Playback uses the separately installed pulseaudio-utils package (paplay).
