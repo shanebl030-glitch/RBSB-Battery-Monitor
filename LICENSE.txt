@@ -1,0 +1,24 @@
+RBSB Battery Monitor — Proprietary Software Licence Agreement
+Copyright © 2026 Shane BlackbuRn. All Rights Reserved.
+Created and Designed by Shane BlackbuRn.
+
+1. Ownership
+All applicable intellectual property rights in the original RBSB Battery Monitor application are reserved by Shane BlackbuRn. Third-party materials remain subject to their own licences.
+
+2. Permission to use
+You are granted a limited, non-exclusive, non-transferable licence to download, install and use official copies of the software, free of charge, for personal or commercial purposes. All application features are available without payment.
+
+3. Restrictions
+Except where expressly permitted by applicable law or an applicable third-party licence, you may not modify, alter, adapt, create derivative versions of, redistribute, sell, repackage, rename or rebrand the application without prior written approval from Shane BlackbuRn. You may not remove or alter copyright notices or creator credits, or misrepresent ownership or authorship. Nothing here restricts rights granted by the licences of separately supplied third-party components, including applicable rights to modify or replace such components and reverse engineer as necessary to exercise those rights.
+
+4. Voluntary contributions
+Users may optionally contribute NZ$1.47 to support continued development. Contributions are not required to use any feature and confer no additional software rights or ownership. Payment is handled externally by PayPal, subject to its terms and fees.
+
+5. Disclaimer
+To the extent permitted by applicable law, the software is provided as is, without warranties. Battery readings are informational and depend on hardware and operating-system support. Nothing in this agreement excludes or limits statutory rights, remedies or guarantees that cannot lawfully be excluded or limited.
+
+6. Third-party components
+The application uses separately installed operating-system libraries and services, subject to their respective licences. See THIRD-PARTY-NOTICES.txt. This proprietary licence does not supersede those licences.
+
+7. Governing law
+This agreement is governed by the applicable laws of New Zealand, subject to mandatory rights and protections under other applicable laws.
