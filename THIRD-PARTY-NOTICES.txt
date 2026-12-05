@@ -1,0 +1,22 @@
+RBSB Battery Monitor — Third-party notices
+
+The package ships the application's Python source, launcher, original SVG icon,
+desktop entry and documentation. It does not bundle the following libraries
+or system services; they are provided separately by the operating system.
+Their respective licences remain in force. The list is a dependency inventory,
+not a complete legal audit of all transitive dependencies or code provenance.
+
+Python / standard library: https://docs.python.org/3/license.html
+PyGObject (LGPL-2.1-or-later): https://pygobject.gnome.org/
+GTK 3 / GLib / GIO: https://www.gtk.org/ ; https://docs.gtk.org/glib/
+PyCairo (LGPL-2.1 or MPL-1.1): https://github.com/pygobject/pycairo/blob/main/COPYING
+Cairo: https://www.cairographics.org/
+SQLite: https://sqlite.org/copyright.html
+UPower: https://upower.freedesktop.org/
+BlueZ: https://www.bluez.org/
+Ayatana AppIndicator / optional legacy AppIndicator: https://github.com/AyatanaIndicators/libayatana-appindicator
+PulseAudio / PipeWire (optional external services): https://www.freedesktop.org/wiki/Software/PulseAudio/ ; https://pipewire.org/
+Desktop theme icons are provided by the system theme and retain its licence.
+For exact installed versions and licence texts, see the corresponding
+/usr/share/doc/<package>/copyright files in the distribution.
+PayPal is an external payment service, not a bundled library or an endorsement.
