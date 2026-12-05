@@ -1,10 +1,22 @@
 # RBSB Battery Monitor
 
-**Version 1.0.0 · Free proprietary software for Linux Mint and Ubuntu**
+**Version 1.1.1 · Free proprietary software for Linux Mint and Ubuntu**
+
+See [Releases](https://github.com/shanebl030-glitch/RBSB-Battery-Monitor/releases) for the latest published installer.
 
 Created and Designed by Shane BlackbuRn — New Zealand.
 
 A lightweight horizontal desktop battery widget with a professional battery and power monitoring dashboard.
+
+## What's new in v1.1.1
+
+- Custom low and critical battery voice warnings that repeat every 60 seconds while active.
+- Dedicated warning windows, configurable thresholds, reminders and sound volume.
+- Optional real automatic suspension with a configurable countdown, charger cancellation and systemd-logind authorisation checks.
+- Safe warning simulation and a separate, confirmed real suspension test.
+- Adjustable 0–100% desktop widget transparency with saved preferences and recovery controls.
+
+See the [changelog](CHANGELOG.md) and [Notifications & Battery Protection guide](docs/WARNING-SYSTEM.md).
 
 ## Features
 
@@ -44,26 +56,40 @@ Right-click the battery for quick access to the dashboard, position locking, aut
 | **Notification settings** | **About and developer support** |
 | [![Settings](screenshots/dashboard-settings.png)](screenshots/dashboard-settings.png) | [![About](screenshots/about-page.png)](screenshots/about-page.png) |
 
-*Screenshots use example readings for illustration. Select an image to view it at full size.*
+*Screenshots show v1.0.0 using example readings. The newer warning windows and transparency controls are not shown. Select an image to view it at full size.*
 
 ## Download and install
 
-The native Debian installer is intended for the [Releases page](https://github.com/shanebl030-glitch/RBSB-Battery-Monitor/releases). If no release is listed yet, the installer has not been published.
+Download the native Debian installer from the [Releases page](https://github.com/shanebl030-glitch/RBSB-Battery-Monitor/releases). If v1.1.1 is not listed yet, it has not been published; the earlier v1.0.0 release remains available.
 
-Close any older running widget before installing. In a terminal, from the folder containing the downloaded installer:
+Close any older running widget before installing. For v1.1.1, open a terminal in the folder containing the downloaded installer:
 
 ```bash
-sudo apt install ./rbsb-battery-monitor_1.0.0_all.deb
+sudo apt install ./rbsb-battery-monitor_1.1.1_all.deb
 rbsb-battery-monitor
 ```
 
-Verify the download against [SHA256SUMS](SHA256SUMS):
+Download the matching [v1.1.1 SHA256SUMS](checksums/v1.1.1/SHA256SUMS) file into the same folder before checking:
 
 ```bash
 sha256sum -c SHA256SUMS
 ```
 
-Right-click the widget to open Battery Information & Status or change startup, position and size preferences.
+The [v1.0.0 checksum](SHA256SUMS) is retained separately for the original installer.
+
+Right-click the widget to open Battery Information & Status, change startup, position, size or transparency, or select **Notifications & Battery Protection**.
+
+### Battery warnings and real suspension
+
+Defaults are 20% low battery, 5% critical battery, 5% suspension threshold, and a 60-second countdown. Automatic suspension is off until explicitly enabled. Voice alerts repeat every minute while their warning remains active. Existing preferences are preserved.
+
+Save your work before testing real suspension. The low and critical simulation buttons never suspend the computer; the separate real-suspend test does. Linux's existing power protection remains enabled. See the [warning and protection guide](docs/WARNING-SYSTEM.md).
+
+For a fully transparent widget, restore visibility with:
+
+```bash
+rbsb-battery-monitor --reset-transparency
+```
 
 ## Bluetooth troubleshooting
 
@@ -85,7 +111,7 @@ If you enjoy this app, consider [buying me a coffee for NZ$1.47 via PayPal](http
 
 ## Validation
 
-The v1.0.0 build report records 30 passing non-GUI tests using mocked GTK imports and isolated Debian package checks with dependency checks bypassed. Live GTK, hardware, login startup, long-term stability and PayPal checkout require desktop verification. Hardware readings depend on operating-system and driver support.
+The v1.1.1 release records 64 passing automated non-GUI tests, including warning scheduling, charger cancellation, suspension logic and voice alert repetition. GTK, logind and audio calls were mocked; the package checksum was verified. Physical suspension, actual audio playback, multi-monitor placement and other live desktop behaviours have not been independently validated in the build environment. Hardware readings depend on operating-system and driver support.
 
 ## Licence
 
