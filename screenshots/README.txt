@@ -1,0 +1,1 @@
+RBSB Battery Monitor v1.0.0 — screenshots rendered by the original app with simulated example battery/device/history data. Not live measurements. Theme follows the capture computer. No personal serial numbers, email addresses or device identifiers included.
