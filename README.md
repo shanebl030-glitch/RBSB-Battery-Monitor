@@ -30,6 +30,34 @@ See the [changelog](CHANGELOG.md) and [Notifications & Battery Protection guide]
 
 ## Screenshots
 
+### Custom Battery Warnings & Protection — v1.1.1
+
+Dedicated warning windows with voice alerts, configurable reminders and optional automatic suspension.
+
+| Low battery warning | Critical battery warning |
+| :---: | :---: |
+| [![Low battery warning](screenshots/warning-low-battery.png)](screenshots/warning-low-battery.png) | [![Critical battery warning and countdown](screenshots/warning-critical-battery.png)](screenshots/warning-critical-battery.png) |
+
+### Notifications & Battery Protection settings
+
+Configure thresholds, countdowns, voice alerts and volume, and safely test warning states.
+
+| Warning and protection preferences | Warning test controls |
+| :---: | :---: |
+| [![Notification and protection settings](screenshots/notification-protection-settings.png)](screenshots/notification-protection-settings.png) | [![Notification and protection tests](screenshots/notification-protection-settings-tests.png)](screenshots/notification-protection-settings-tests.png) |
+
+### Adjustable widget transparency
+
+Adjust the desktop battery widget from 0% to 100% transparency without affecting warning windows or the dashboard.
+
+[![Widget transparency controls](screenshots/widget-transparency.png)](screenshots/widget-transparency.png)
+
+*The v1.1.1 images above show example battery readings and settings. Click any image to enlarge it.*
+
+---
+
+### Original v1.0.0 gallery
+
 ### Desktop battery widget
 
 A compact horizontal battery with all essential readings inside the casing.
@@ -56,7 +84,7 @@ Right-click the battery for quick access to the dashboard, position locking, aut
 | **Notification settings** | **About and developer support** |
 | [![Settings](screenshots/dashboard-settings.png)](screenshots/dashboard-settings.png) | [![About](screenshots/about-page.png)](screenshots/about-page.png) |
 
-*Screenshots show v1.0.0 using example readings. The newer warning windows and transparency controls are not shown. Select an image to view it at full size.*
+*The original gallery shows v1.0.0 with example readings. Select an image to view it at full size.*
 
 ## Download and install
 
