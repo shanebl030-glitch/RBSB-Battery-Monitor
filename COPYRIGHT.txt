@@ -1,0 +1,6 @@
+RBSB Battery Monitor — Copyright Notice
+Copyright © 2026 Shane BlackbuRn. All Rights Reserved.
+Created and Designed by Shane BlackbuRn.
+Original application code, artwork and documentation: proprietary freeware,
+subject to LICENSE.txt and applicable law. Third-party rights are excluded
+from this ownership notice. Development used AI-assisted programming.
