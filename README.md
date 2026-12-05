@@ -16,6 +16,36 @@ A lightweight horizontal desktop battery widget with a professional battery and 
 - 90-day local history, graphs, notifications, CSV exports and reports.
 - System tray integration and local diagnostics.
 
+## Screenshots
+
+### Desktop battery widget
+
+A compact horizontal battery with all essential readings inside the casing.
+
+| Normal operation | Charging | Low battery |
+| :---: | :---: | :---: |
+| <img src="screenshots/widget-desktop.png" width="250" alt="Desktop battery widget"> | <img src="screenshots/widget-charging.png" width="250" alt="Charging battery widget"> | <img src="screenshots/widget-low-battery.png" width="250" alt="Low battery widget"> |
+
+### Widget settings
+
+Right-click the battery for quick access to the dashboard, position locking, automatic startup and appearance controls.
+
+<img src="screenshots/widget-menu.png" width="440" alt="Widget right-click settings menu">
+
+### Information & Status dashboard
+
+| Battery overview | Battery protection |
+| :---: | :---: |
+| [![Overview](screenshots/dashboard-overview.png)](screenshots/dashboard-overview.png) | [![Protection](screenshots/dashboard-protection.png)](screenshots/dashboard-protection.png) |
+| **Battery health** | **Historical graphs** |
+| [![Health](screenshots/dashboard-health.png)](screenshots/dashboard-health.png) | [![History](screenshots/dashboard-history.png)](screenshots/dashboard-history.png) |
+| **Connected devices** | **Performance reports** |
+| [![Devices](screenshots/dashboard-devices.png)](screenshots/dashboard-devices.png) | [![Reports](screenshots/dashboard-reports.png)](screenshots/dashboard-reports.png) |
+| **Notification settings** | **About and developer support** |
+| [![Settings](screenshots/dashboard-settings.png)](screenshots/dashboard-settings.png) | [![About](screenshots/about-page.png)](screenshots/about-page.png) |
+
+*Screenshots use example readings for illustration. Select an image to view it at full size.*
+
 ## Download and install
 
 The native Debian installer is intended for the [Releases page](https://github.com/shanebl030-glitch/RBSB-Battery-Monitor/releases). If no release is listed yet, the installer has not been published.
